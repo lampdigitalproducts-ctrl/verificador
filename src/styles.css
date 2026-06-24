@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+/* Estilos Globais */
+body {
+    background-color: #0d5ee5; /* Azul principal */
+    color: white;
+    font-family: Arial, sans-serif;
+    padding-bottom: 100px; /* Espaço para o rodapé */
+}
+
+/* Rodapé Fixo */
+footer {
+    background-color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 15px 0;
+    border-top: 2px solid #ffc107;
+    z-index: 1000;
+}
